@@ -59,7 +59,10 @@ export function ScrollRevealGroup({
         },
       });
     },
-    { scope: containerRef, dependencies: [prefersReducedMotion, stagger, start] },
+    {
+      scope: containerRef,
+      dependencies: [prefersReducedMotion, stagger, start],
+    },
   );
 
   return (

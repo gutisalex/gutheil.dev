@@ -1,6 +1,6 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { dump, load } from "js-yaml";
+import { load } from "js-yaml";
 
 const cvYamlPath = join(process.cwd(), "data", "Alexander_Gutheil_CV.yaml");
 const contentDir = join(process.cwd(), "content");

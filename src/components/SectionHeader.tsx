@@ -16,11 +16,7 @@ export function SectionHeader({
   return (
     <header
       data-section-header
-      className={cn(
-        "mb-12",
-        align === "center" && "text-center",
-        className,
-      )}
+      className={cn("mb-12", align === "center" && "text-center", className)}
     >
       <p
         className={cn(
