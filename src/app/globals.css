@@ -169,6 +169,7 @@
       scroll-behavior: auto;
     }
 
+    /* biome-ignore-start lint/complexity/noImportantStyles: intentional, reduced motion must override inline and animation-library styles */
     [data-hero-item],
     [data-reveal],
     [data-timeline-entry],
@@ -186,6 +187,7 @@
     [data-timeline-line] {
       transform: scaleY(1) !important;
     }
+    /* biome-ignore-end lint/complexity/noImportantStyles: reduced-motion override */
   }
 }
 

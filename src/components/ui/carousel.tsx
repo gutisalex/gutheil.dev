@@ -291,12 +291,12 @@ function CarouselDots({ className, ...props }: React.ComponentProps<"div">) {
 }
 
 export {
-  type CarouselApi,
   Carousel,
+  type CarouselApi,
   CarouselContent,
-  CarouselItem,
-  CarouselPrevious,
-  CarouselNext,
   CarouselDots,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
   useCarousel,
 };

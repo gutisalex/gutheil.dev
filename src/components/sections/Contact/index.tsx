@@ -1,5 +1,5 @@
-import { ScrollRevealGroup } from "@/components/motion/ScrollRevealGroup";
 import { LinkedinIcon } from "@/components/LinkedinIcon";
+import { ScrollRevealGroup } from "@/components/motion/ScrollRevealGroup";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/ui/button";
 import type { HeroSection } from "@/lib/content";
@@ -19,10 +19,7 @@ export function Contact({ hero }: ContactProps) {
     >
       <div className="hero-mesh absolute inset-0 opacity-60" />
 
-      <ScrollRevealGroup
-        className="relative mx-auto max-w-6xl"
-        stagger={0.14}
-      >
+      <ScrollRevealGroup className="relative mx-auto max-w-6xl" stagger={0.14}>
         <div data-reveal>
           <SectionHeader
             label="05 — Contact"

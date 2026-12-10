@@ -5,9 +5,9 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useRef } from "react";
 import { SectionHeader } from "@/components/SectionHeader";
+import type { Experience as ExperienceType } from "@/lib/content";
 import { revealDuration, revealEase } from "@/lib/motion/constants";
 import { usePrefersReducedMotion } from "@/lib/motion/usePrefersReducedMotion";
-import type { Experience as ExperienceType } from "@/lib/content";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
